@@ -2,7 +2,7 @@
 
 An n8n workflow that sorts new leads. Plain rules decide who is worth a call. AI writes the words. Nothing is ever sent. Every reply is a draft for a person to read first.
 
-**Demo video:** PASTE-YOUR-LOOM-LINK-HERE
+**Demo video:** https://www.loom.com/share/4844db10194a48339c9454d72dfb0578
 
 ## The problem
 
